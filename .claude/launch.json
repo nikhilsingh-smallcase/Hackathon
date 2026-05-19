@@ -1,0 +1,13 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "smallcase-frontend",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--", "--host"],
+      "cwd": "/Users/nikhilsingh/Desktop/code/Personal/Hackathon/frontend",
+      "port": 5173,
+      "autoPort": false
+    }
+  ]
+}
