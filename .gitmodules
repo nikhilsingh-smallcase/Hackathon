@@ -1,0 +1,6 @@
+[submodule "MCP_Server"]
+	path = MCP_Server
+	url = git@github.com:nikhilsingh-smallcase/mcp_server.git
+[submodule "analytics-slack-bot"]
+	path = analytics-slack-bot
+	url = git@github.com:nikhilsingh-smallcase/slack_bot.git
